@@ -1,7 +1,7 @@
-package com.flare.flare.controller;
+package com.flare.controller;
 
-import com.flare.flare.model.App;
-import com.flare.flare.repo.AppRepository;
+import com.flare.model.App;
+import com.flare.repo.AppRepository;
 import org.springframework.stereotype.Controller;
 import org.springframework.ui.Model;
 import org.springframework.web.bind.annotation.*;

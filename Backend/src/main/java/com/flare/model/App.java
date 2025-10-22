@@ -1,4 +1,4 @@
-package com.flare.flare.model;
+package com.flare.model;
 
 import jakarta.persistence.*; // (Spring Boot 3 uses Jakarta namespaces internally)
 

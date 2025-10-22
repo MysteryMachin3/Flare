@@ -1,4 +1,4 @@
-package com.flare.flare;
+package com.flare;
 
 import org.springframework.boot.SpringApplication;
 import org.springframework.boot.autoconfigure.SpringBootApplication;
@@ -9,5 +9,4 @@ public class FlareApplication {
 	public static void main(String[] args) {
 		SpringApplication.run(FlareApplication.class, args);
 	}
-
 }
